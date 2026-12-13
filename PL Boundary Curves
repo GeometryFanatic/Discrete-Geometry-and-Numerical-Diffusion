@@ -14,7 +14,7 @@ y_vals = [f(x) for x in x_vals]
 for i in range(len(x_vals)):
     plt.scatter(x_vals[i], y_vals[i])
 
-# plt.plot(x_vals, y_vals, label="f(x) = x^2")
+# plt.plot(x_vals, y_vals, label="PL Domain")
 
 plt.axhline(0, color="black", linewidth=0.8)
 plt.axvline(0, color="black", linewidth=0.8)
